@@ -1,0 +1,71 @@
+contract_id,project_name,scope_category,status,estimated_budget_usd,request_date,erp_raise_date,po_issued_date
+PR-202601,Public Operations Initiative #01,Consulting & Advisory,In Progress,587492.39,2025-05-29,2025-06-08,2025-06-23
+PR-202602,Public Operations Initiative #02,Equipment & Hardware,Completed,391676.16,2026-01-17,2026-02-06,2026-02-18
+PR-202603,Public Operations Initiative #03,IT & Software Subscriptions,In Progress,426583.56,2025-12-11,2026-01-01,2026-01-21
+PR-202604,Public Operations Initiative #04,Facility Maintenance,Cancelled,824650.44,2025-05-20,2025-05-27,
+PR-202605,Public Operations Initiative #05,Consulting & Advisory,In Progress,814220.31,2025-07-24,2025-07-29,2025-09-07
+PR-202606,Public Operations Initiative #06,Training & Operations,Cancelled,469480.34,2025-08-26,2025-08-30,
+PR-202607,Public Operations Initiative #07,Facility Maintenance,In Progress,429811.42,2025-08-05,2025-08-25,2025-09-06
+PR-202608,Public Operations Initiative #08,Consulting & Advisory,In Progress,224262.31,2025-09-25,2025-09-29,2025-10-28
+PR-202609,Public Operations Initiative #09,Logistics Services,Completed,878291.63,2025-04-24,2025-05-11,2025-06-25
+PR-202610,Public Operations Initiative #10,Logistics Services,Cancelled,642571.19,2025-02-19,2025-02-25,
+PR-202611,Public Operations Initiative #11,Equipment & Hardware,Completed,663897.56,2025-09-03,2025-09-08,2025-10-12
+PR-202612,Public Operations Initiative #12,Training & Operations,Completed,325375.27,2025-02-03,2025-02-18,2025-03-18
+PR-202613,Public Operations Initiative #13,Logistics Services,In Progress,226718.94,2026-03-11,2026-03-15,2026-04-04
+PR-202614,Public Operations Initiative #14,Consulting & Advisory,Completed,410681.24,2026-02-27,2026-03-06,2026-04-04
+PR-202615,Public Operations Initiative #15,Training & Operations,In Progress,95515.01,2026-02-14,2026-02-21,2026-04-07
+PR-202616,Public Operations Initiative #16,Consulting & Advisory,Completed,152436.87,2025-07-02,2025-07-10,2025-07-28
+PR-202617,Public Operations Initiative #17,Consulting & Advisory,Completed,232859.29,2025-11-15,2025-11-28,2026-01-05
+PR-202618,Public Operations Initiative #18,Logistics Services,Cancelled,151078.01,2026-03-29,2026-04-12,
+PR-202619,Public Operations Initiative #19,Logistics Services,In Progress,498615.72,2025-02-06,2025-02-27,2025-03-09
+PR-202620,Public Operations Initiative #20,Facility Maintenance,Completed,406186.26,2026-03-29,2026-04-13,2026-05-14
+PR-202621,Public Operations Initiative #21,Consulting & Advisory,Cancelled,528602.94,2025-05-04,2025-05-08,
+PR-202622,Public Operations Initiative #22,Facility Maintenance,In Progress,405714.8,2025-09-16,2025-09-26,2025-10-22
+PR-202623,Public Operations Initiative #23,Training & Operations,Completed,696569.91,2025-03-27,2025-04-09,2025-04-29
+PR-202624,Public Operations Initiative #24,Training & Operations,In Progress,270997.12,2025-07-02,2025-07-19,2025-07-31
+PR-202625,Public Operations Initiative #25,Consulting & Advisory,In Progress,866429.89,2025-03-08,2025-03-27,2025-04-21
+PR-202626,Public Operations Initiative #26,Training & Operations,Cancelled,758324.76,2025-11-01,2025-11-08,
+PR-202627,Public Operations Initiative #27,Facility Maintenance,In Progress,308248.53,2026-01-04,2026-01-12,2026-02-06
+PR-202628,Public Operations Initiative #28,Consulting & Advisory,In Progress,591870.2,2025-12-14,2025-12-31,2026-01-19
+PR-202629,Public Operations Initiative #29,Consulting & Advisory,Completed,223879.56,2025-02-03,2025-02-17,2025-03-14
+PR-202630,Public Operations Initiative #30,Logistics Services,Cancelled,649374.23,2026-03-12,2026-03-23,
+PR-202631,Public Operations Initiative #31,Training & Operations,In Progress,726148.98,2026-01-28,2026-02-07,2026-03-12
+PR-202632,Public Operations Initiative #32,Facility Maintenance,In Progress,48274.53,2025-10-15,2025-11-04,2025-11-23
+PR-202633,Public Operations Initiative #33,Equipment & Hardware,In Progress,904661.76,2026-02-18,2026-02-26,2026-04-06
+PR-202634,Public Operations Initiative #34,Consulting & Advisory,Cancelled,283835.42,2026-04-12,2026-04-28,
+PR-202635,Public Operations Initiative #35,Consulting & Advisory,In Progress,611508.91,2026-03-01,2026-03-13,2026-04-01
+PR-202636,Public Operations Initiative #36,Training & Operations,Completed,140162.12,2025-07-08,2025-07-13,2025-08-26
+PR-202637,Public Operations Initiative #37,Equipment & Hardware,Cancelled,422179.52,2025-08-09,2025-08-29,
+PR-202638,Public Operations Initiative #38,Training & Operations,Cancelled,577150.28,2025-07-02,2025-07-11,
+PR-202639,Public Operations Initiative #39,Equipment & Hardware,Cancelled,763225.5,2025-08-24,2025-09-01,
+PR-202640,Public Operations Initiative #40,Facility Maintenance,In Progress,161264.13,2025-04-08,2025-04-25,2025-05-26
+PR-202641,Public Operations Initiative #41,Consulting & Advisory,In Progress,692114.6,2025-08-04,2025-08-15,2025-09-04
+PR-202642,Public Operations Initiative #42,Facility Maintenance,In Progress,809133.1,2026-01-25,2026-02-09,2026-02-27
+PR-202643,Public Operations Initiative #43,Consulting & Advisory,In Progress,611395.59,2025-10-02,2025-10-10,2025-10-21
+PR-202644,Public Operations Initiative #44,IT & Software Subscriptions,Completed,461184.22,2025-02-08,2025-02-14,2025-03-14
+PR-202645,Public Operations Initiative #45,Consulting & Advisory,Completed,637940.05,2025-02-03,2025-02-24,2025-04-06
+PR-202646,Public Operations Initiative #46,Facility Maintenance,In Progress,572564.64,2025-08-31,2025-09-11,2025-09-28
+PR-202647,Public Operations Initiative #47,Logistics Services,In Progress,87977.04,2025-02-19,2025-02-23,2025-03-23
+PR-202648,Public Operations Initiative #48,IT & Software Subscriptions,Completed,728744.67,2025-04-23,2025-05-10,2025-05-20
+PR-202649,Public Operations Initiative #49,Training & Operations,Cancelled,252788.16,2025-05-08,2025-05-14,
+PR-202650,Public Operations Initiative #50,Consulting & Advisory,Completed,294319.28,2025-08-06,2025-08-11,2025-09-22
+PR-202651,Public Operations Initiative #51,Logistics Services,Cancelled,202144.24,2025-08-01,2025-08-21,
+PR-202652,Public Operations Initiative #52,Equipment & Hardware,In Progress,147776.18,2025-04-06,2025-04-13,2025-04-29
+PR-202653,Public Operations Initiative #53,IT & Software Subscriptions,Completed,732061.19,2025-12-29,2026-01-13,2026-01-30
+PR-202654,Public Operations Initiative #54,Facility Maintenance,Cancelled,693832.62,2025-12-12,2025-12-20,
+PR-202655,Public Operations Initiative #55,Facility Maintenance,Cancelled,853241.49,2026-03-22,2026-04-07,
+PR-202656,Public Operations Initiative #56,Logistics Services,Completed,713659.09,2025-04-17,2025-05-05,2025-06-14
+PR-202657,Public Operations Initiative #57,Training & Operations,Cancelled,254140.35,2026-01-16,2026-01-22,
+PR-202658,Public Operations Initiative #58,Logistics Services,In Progress,708368.02,2025-12-06,2025-12-11,2025-12-28
+PR-202659,Public Operations Initiative #59,Logistics Services,Cancelled,382669.95,2025-07-11,2025-08-01,
+PR-202660,Public Operations Initiative #60,Equipment & Hardware,In Progress,63444.12,2025-04-23,2025-04-30,2025-05-07
+PR-202661,Public Operations Initiative #61,Facility Maintenance,Cancelled,312637.37,2025-04-05,2025-04-23,
+PR-202662,Public Operations Initiative #62,Consulting & Advisory,Cancelled,81466.71,2025-04-25,2025-05-08,
+PR-202663,Public Operations Initiative #63,Facility Maintenance,In Progress,773967.16,2025-02-18,2025-03-05,2025-03-29
+PR-202664,Public Operations Initiative #64,IT & Software Subscriptions,Completed,181426.24,2026-01-12,2026-01-15,2026-02-09
+PR-202665,Public Operations Initiative #65,Training & Operations,In Progress,508606.39,2026-03-04,2026-03-14,2026-04-01
+PR-202666,Public Operations Initiative #66,IT & Software Subscriptions,In Progress,94388.15,2025-06-04,2025-06-15,2025-07-02
+PR-202667,Public Operations Initiative #67,IT & Software Subscriptions,Completed,48908.63,2025-02-15,2025-02-24,2025-03-11
+PR-202668,Public Operations Initiative #68,Logistics Services,In Progress,100450.83,2026-04-27,2026-05-08,2026-05-26
+PR-202669,Public Operations Initiative #69,IT & Software Subscriptions,Cancelled,179706.15,2025-12-27,2025-12-31,
+PR-202670,Public Operations Initiative #70,IT & Software Subscriptions,In Progress,942526.62,2025-09-17,2025-09-22,2025-10-09

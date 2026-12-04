@@ -1,0 +1,15 @@
+program_rep,support_type,allocated_budget_usd,actual_spent_usd,request_status,compliance_flag,completion_days
+Representative-01,Reimbursement,85000.0,17499.81,Processing Payment,Compliant,73
+Representative-02,Direct Transfer,85000.0,11924.16,Completed,Compliant,85
+Representative-03,Reimbursement,85000.0,7814.16,Approved,Compliant,37
+Representative-04,Reimbursement,85000.0,5932.65,Completed,Compliant,44
+Representative-05,Reimbursement,85000.0,19112.56,Pending Documents,Non-Compliant,81
+Representative-06,Direct Transfer,85000.0,8485.87,Pending Documents,Compliant,65
+Representative-07,Direct Transfer,85000.0,15871.51,Approved,Compliant,53
+Representative-08,Reimbursement,85000.0,15140.25,Approved,Compliant,15
+Representative-09,Direct Transfer,85000.0,13637.32,Processing Payment,Compliant,18
+Representative-10,Direct Transfer,85000.0,7220.49,Processing Payment,Compliant,79
+Representative-11,Direct Transfer,85000.0,7504.12,Processing Payment,Compliant,56
+Representative-12,Direct Transfer,85000.0,6128.46,Processing Payment,Compliant,37
+Representative-13,Reimbursement,85000.0,3921.76,Approved,Compliant,30
+Representative-14,Direct Transfer,85000.0,23788.0,In Review,Compliant,52
