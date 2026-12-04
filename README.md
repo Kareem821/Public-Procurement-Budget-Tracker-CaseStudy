@@ -4,6 +4,16 @@
 
 ---
 
+## Dashboard Previews
+
+### Procurement Requests (PRs) Tracker & SLA
+![PRs Tracker Overview](screenshots/prs_tracker_overview.png)
+![PRs Tracker SLA](screenshots/prs_tracker_sla.png)
+
+### Grant Budget & Risk Assessment
+![Budget Overview](screenshots/emf_budget_overview.png)
+![Risk Assessment](screenshots/emf_risk_assessment.png)
+
 ## Business Problem
 Procurement and grant-administration teams managing dozens of parallel contracts often lack a unified view connecting initial request intake, ERP submission, purchase-order (PO) issuance, and actual budget burn rate.
 
